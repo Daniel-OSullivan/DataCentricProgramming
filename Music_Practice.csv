@@ -7,3 +7,19 @@ date,time_of_day,day_type,instrument,minutes_played,new_song_or_original,songs_p
 2026-11-05,evening,college,guitar,20,neither,2,riffing,2,3
 2026-11-06,afternoon,college+work,guitar,40,neither,4,riffing,3,4
 2026-11-08,morning,rest,guitar,30,new song,2,riffing,2,3
+2026-11-09,morning,college,bass,20,new song,1,practice,4,4
+2026-11-10,evening,college,guitar,15,neither,4,riffing,2,3
+2026-11-11,evening,college+work,guitar,45,new song,8,riffing,4,5
+2026-11-12,evening,college,guitar,35,new song,3,riffing,3,4
+2026-11-15,afternoon,work,guitar,20,neither,9,riffing,4,5
+2026-11-16,evening,college,guitar,25,new song,11,riffing,5,5
+2026-11-17,evening,college,guitar,40,original,4,riffing,4,5
+2026-11-18,evening,college+work,guitar,20,new song,2,riffing,4,5
+2026-11-19,evening,college,bass,35,neither,5,riffing,2,4
+2026-11-20,evening,college+work,guitar,15,neither,3,riffing,2,3
+2026-11-21,evening,work,guitar,90,new song,10,riffing,4,5
+2026-11-22,evening,work,guitar,35,neither,5,riffing,3,4
+2026-11-23,evening,college,guitar,45,neither,6,riffing,2,4
+2026-11-24,evening,college,guitar,60,new song,7,riffing,3,3
+2026-11-25,evening,college+work,bass,30,neither,4,riffing,2,4
+2026-11-26,evening,college,guitar,25,new song,3,riffing,4,5
