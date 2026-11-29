@@ -109,6 +109,86 @@ def load_database():
 
 
 
+# Part 2 : SQL
+QUERIES = {
+    "Q1: How many sessions per instrument? (COUNT, GROUP BY)": f"""
+        SELECT instrument, COUNT(*) AS sessions
+        FROM {TABLE}
+        GROUP BY instrument""",
+
+    "Q2: Average enjoyment by day type, highest first (AVG, GROUP BY, ORDER BY)": f"""
+        SELECT day_type, ROUND(AVG(enjoyment), 2) AS avg_enjoyment,
+               COUNT(*) AS sessions
+        FROM {TABLE}
+        WHERE is_valid = 1
+        GROUP BY day_type
+        ORDER BY avg_enjoyment DESC""",
+
+    "Q3: Practice vs riffing: average minutes, productivity, enjoyment (AVG, GROUP BY)": f"""
+        SELECT practice_or_riffing,
+               ROUND(AVG(minutes_played), 1) AS avg_minutes,
+               ROUND(AVG(productivity), 2)   AS avg_productivity,
+               ROUND(AVG(enjoyment), 2)      AS avg_enjoyment
+        FROM {TABLE}
+        WHERE is_valid = 1
+        GROUP BY practice_or_riffing""",
+
+    "Q4: Five longest sessions (WHERE, ORDER BY, LIMIT)": f"""
+        SELECT date, instrument, minutes_played, songs_played, enjoyment
+        FROM {TABLE}
+        WHERE is_valid = 1
+        ORDER BY minutes_played DESC
+        LIMIT 5""",
+
+    "Q5: Total minutes and songs per instrument (SUM, GROUP BY, ORDER BY)": f"""
+        SELECT instrument,
+               SUM(minutes_played) AS total_minutes,
+               SUM(songs_played)   AS total_songs
+        FROM {TABLE}
+        WHERE is_valid = 1
+        GROUP BY instrument
+        ORDER BY total_minutes DESC""",
+
+    "Q6: Average enjoyment by time of day (AVG, GROUP BY, ORDER BY)": f"""
+        SELECT time_of_day, ROUND(AVG(enjoyment), 2) AS avg_enjoyment,
+               COUNT(*) AS sessions
+        FROM {TABLE}
+        WHERE is_valid = 1
+        GROUP BY time_of_day
+        ORDER BY avg_enjoyment DESC""",
+
+    "Q7: Sessions where enjoyment was 5 (WHERE, ORDER BY)": f"""
+        SELECT date, instrument, day_type, new_song_or_original, minutes_played
+        FROM {TABLE}
+        WHERE enjoyment = 5 AND is_valid = 1
+        ORDER BY date""",
+
+    "Q8: Which song types average more than 3 songs per session? (HAVING)": f"""
+        SELECT new_song_or_original, ROUND(AVG(songs_played), 2) AS avg_songs
+        FROM {TABLE}
+        WHERE is_valid = 1
+        GROUP BY new_song_or_original
+        HAVING AVG(songs_played) > 3""",
+
+    "Q9: Which rows were flagged as bad data, and why? (COUNT, GROUP BY)": f"""
+        SELECT issue, COUNT(*) AS num_rows
+        FROM {TABLE}
+        WHERE is_valid = 0
+        GROUP BY issue""",
+}
+
+
+def run_queries():
+    conn = sqlite3.connect(DB_PATH)
+    for title, sql in QUERIES.items():
+        print(f"\n{title}")
+        result = pd.read_sql(sql, conn)
+        print(result.to_string(index=False) if len(result) else "(no rows)")
+    conn.close()
+
+
+
 # End
 
 load_database()
+run_queries()
