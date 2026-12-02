@@ -87,7 +87,7 @@ Place the following files in the same project direactory
 * Basic matplotlib function and uses
 
 # What I am most proud of in the assignment
-Im most proud of my progress in learning how to code and build projects with python, being able to use an SQLite3 database `music_data.db`, `pandas` for filtering and cleaning data, and `matplotlib` for visualising my data, all inside a an easy to use and navigate menu. This is a project ive showed off to my older brother who is aslo in a computer science adjacent course and told me i should be very proud of it
+Im most proud of my progress in learning how to code and build projects with python, being able to use an SQLite3 database `music_data.db`, `pandas` for filtering and cleaning data, and `matplotlib` for visualising my data, all inside a an easy to use and navigate menu. This is a project ive showed off to my older brother who is aslo in a computer science adjacent course and told me i should be very proud of it. Also, I showed 2 of the new songs I created while making this project and are now part of our setlist
 
 # What I learned
 Completing this project helped me build practical skills working with SQLite3, pandas and matplotlib inside a command line interface in Python. I learned how to clean data as it is loaded (checking types, handling missing values and flagging out-of-range values), how to load a table into a DataFrame to plot it, and also got a better understanding of validating user input and keeping a menu loop working when someone types something unexpected.
@@ -96,4 +96,5 @@ Completing this project helped me build practical skills working with SQLite3, p
 If I did this again, I would add a way to edit or delete a row from inside the program, since at the moment a mistake in an added row can only be fixed by opening data.csv directly. I would also add a graph of my progress over time, which I left out to keep the project focused on my three questions.
 
 # Pictures and Videos
-! [Dissapear](18930.jpg)
+[Dissapear](18930.jpg)
+This is one of the original songs i made while doing this project which my band loved
