@@ -35,3 +35,5 @@ My assignment will be collcting data on playing guitar and bass. I will record t
 | Productivity | Integer | Rating (1-5) | My own rating of how productive the session felt, where 1 is not productive at all and 5 is extremely productive. |
 |---|---|---|---|
 | Enjoyment	| Integer | Rating (1-5) | My own rating of how much I enjoyed the session, where 1 is not enjoyable at all and 5 is extremely enjoyable. |
+
+# 

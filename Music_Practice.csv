@@ -26,3 +26,4 @@ date,time_of_day,day_type,instrument,minutes_played,new_song_or_original,songs_p
 2026-11-27,evening,college,guitar,15,neither,3,riffing,2,3
 2026-11-28,morning,rest,guitar,45,new song,9,riffing,3,5
 2026-11-29,afternoon,work,guitar,25,neither,3,riffing,2,4
+2026-11-30,morning,college,bass,20,neither,5,riffing,2,4
