@@ -96,3 +96,4 @@ Completing this project helped me build practical skills working with SQLite3, p
 If I did this again, I would add a way to edit or delete a row from inside the program, since at the moment a mistake in an added row can only be fixed by opening data.csv directly. I would also add a graph of my progress over time, which I left out to keep the project focused on my three questions.
 
 # Pictures and Videos
+! [Dissapear](18930.jpg)
