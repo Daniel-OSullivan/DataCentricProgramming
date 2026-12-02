@@ -42,26 +42,26 @@ A Python command line interface for cleaning, loading, querying, inserting and v
 # Instructions for use
 Run the file and choose options 1 to 5:
 
-1: Data Cleanup info
-    See what the cleaning step did (rows read, duplicates dropped, rows flagged, rows loaded)
-    Also lists any flagged rows and the reason they were flagged
+## 1: Data Cleanup info
+    See what the cleaning step did (rows read, duplicates dropped, rows flagged, rows loaded).  
+    Also lists any flagged rows and the reason they were flagged.  
 
-2: SQL questions
-    Press 1 for: Which days do I get the most practice in on?
-    Press 2 for: How does learning a new song or creating an original affect productivity and enjoyment?
-    Press 3 for: What time of day is most common / most productive?
-    The SQL is shown on screen along with its result table
+## 2: SQL questions
+    Press 1 for: Which days do I get the most practice in on?  
+    Press 2 for: How does learning a new song or creating an original affect productivity and enjoyment?  
+    Press 3 for: What time of day is most common / most productive?  
+    The SQL is shown on screen along with its result table.  
 
-3: Graph Data
-    Press 1 to plot total and average minutes played for each type of day (bar charts)
-    Press 2 to plot average productivity and enjoyment for new song / original / neither (grouped bar chart)
-    Press 3 to plot how often I play at each time of day and how productive each time of day is (bar charts)
-    Close the chart window to return to the menu
+## 3: Graph Data
+    Press 1 to plot total and average minutes played for each type of day (bar charts).  
+    Press 2 to plot average productivity and enjoyment for new song / original / neither (grouped bar chart).  
+    Press 3 to plot how often I play at each time of day and how productive each time of day is (bar charts).  
+    Close the chart window to return to the menu.  
 
-4: Input new data
-    Follow the prompts to enter the date, time of day, day type, instrument, minutes played, new song or original, songs played, practice or riffing, productivity and enjoyment
-    Each answer is checked and re-asked if it is invalid (wrong date format, a choice that isn't in the list, or a number out of range)
-    The new row is added to the end of Music_Practice.csv and the database is reloaded straight away
+## 4: Input new data
+    Follow the prompts to enter the date, time of day, day type, instrument, minutes played, new song or original, songs played, practice or riffing, productivity and enjoyment.   
+    Each answer is checked and re-asked if it is invalid (wrong date format, a choice that isn't in the list, or a number out of range).  
+    The new row is added to the end of Music_Practice.csv and the database is reloaded straight away.  
 
-5: Quit
-    Press 5 to exit the application
+## 5: Quit
+    Press 5 to exit the application.  
